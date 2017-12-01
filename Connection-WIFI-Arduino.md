@@ -28,3 +28,10 @@ void loop() {
 }
 
 ATTTENTION dans la console (le serial monitor) il faut selectionner le bon baud et les bonnes fin de lignes : LR/CR
+
+Les instruction ensuite envoyées à notre ESP 👍 AT+RST
+ATE0
+AT+CWMODE=1
+AT+CWJAP="SSID","password"
+AT+CIPMUX=0
+AT+CIPCLOSE
