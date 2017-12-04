@@ -37,4 +37,7 @@ Les instruction ensuite envoyées à notre ESP 👍
 * AT+CIPMUX=0
 * AT+CIPCLOSE
 
-http://forum.arduino.cc/index.php?topic=447452.0
+
+Sources :
+* http://forum.arduino.cc/index.php?topic=447452.0
+* https://www.fais-le-toi-meme.fr/fr/electronique/materiel/esp8266-arduino-wifi-2-euros
